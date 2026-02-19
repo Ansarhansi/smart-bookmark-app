@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:5000/api/bookmarks",
+  baseURL: "https://smart-bookmark-app-51cj.onrender.com/api/bookmarks",
 });
 
 export default API;
